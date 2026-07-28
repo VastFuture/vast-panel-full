@@ -1,0 +1,1 @@
+module.exports = {"content":["./src/app/**/*.{js,jsx,ts,tsx}"],"theme":{"extend":{"colors":{"primary":{"500":"#3b82f6","600":"#2563eb","700":"#1d4ed8"},"secondary":{"500":"#10b981","600":"#059669","700":"#047857"},"danger":{"500":"#ef4444","600":"#dc2626","700":"#b91c1c"}}},"fontFamily":{"sans":["Inter","sans-serif"]}}},"plugins":[]}
